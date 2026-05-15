@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario Galaxy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Navigation -->
+    <nav class="floating-nav" aria-label="Navegação da página">
+        <ul class="floating-nav__list">
+            <li><a href="#hero" class="floating-nav__link floating-nav__link--active" data-section="hero">SMG</a></li>
+            <li><span class="floating-nav__separator"></span></li>
+            <li><a href="#characters" class="floating-nav__link" data-section="characters">Personagens</a></li>
+            <li><span class="floating-nav__separator"></span></li>
+            <li><a href="#trailers" class="floating-nav__link" data-section="trailers">Trailers</a></li>
+            <li><span class="floating-nav__separator"></span></li>
+            <li><a href="#premiere" class="floating-nav__link" data-section="premiere">Estreia</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero__media-layer" aria-hidden="true">
+        <video class="hero__mario" autoplay loop muted playsinline poster="assets/images/mario-original.webp">
+          <source src="assets/videos/mario-clip-alpha.webm" type="video/webm">
+          <source src="assets/videos/mario-clip-min.mp4" type="video/mp4">
+        </video>
+
+        <video class="hero__yoshi" autoplay loop muted playsinline poster="assets/images/yoshi-perso.webp">
+          <source src="assets/videos/yoshi-video-alpha.webm" type="video/webm">
+          <source src="assets/videos/yoshi-video-min.mp4" type="video/mp4">
+        </video>
+
+        <video class="hero__planet" autoplay loop muted playsinline>
+          <source src="assets/videos/planet-3d-alpha.webm" type="video/webm">
+          <source src="assets/videos/planet-3d-min.mp4" type="video/mp4">
+        </video>
+
+        <img class="hero__star hero__star--left" src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+        <img class="hero__star hero__star--right" src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+        <img class="hero__star hero__star--center" src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+      </div>
+
+      <div class="hero__content-layer">
+        <div class="hero__badge">NOS CINEMAS AGORA</div>
+
+        <h1 class="hero__title">
+          <span class="hero__title-line1">Super Mario</span>
+          <span class="hero__title-line2">Galaxy: O Filme</span>
+        </h1>
+
+        <p class="hero__subtitle">UMA AVENTURA ÉPICA PELO COSMOS</p>
+
+        <button class="hero__cta" type="button">
+          Assistir Trailer
+          <span class="hero__cta-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="hero__scroll-indicator">
+        <span class="hero__scroll-text">ROLE PARA EXPLORAR</span>
+      </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters" class="characters">
+        <h2>Personagens</h2>
+        <p>Conheça os personagens do jogo</p>
+    </section>
+
+    <!-- Trailers Section -->
+    <section id="trailers" class="trailers">
+        <h2>Trailers</h2>
+        <p>Assista aos trailers</p>
+    </section>
+
+    <!-- Premiere Section -->
+    <section id="premiere" class="premiere">
+        <h2>Estreia</h2>
+        <p>Informações sobre a estreia</p>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
