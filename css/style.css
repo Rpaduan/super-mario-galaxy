@@ -256,14 +256,13 @@ section {
 .hero {
   min-height: 100vh;
   position: relative;
-  overflow: hidden;
+  /* overflow: hidden; */
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
   padding: var(--space-4xl) var(--space-2xl);
-  background: var(--bg-deep);
 }
 
 .hero__media-layer {
@@ -279,14 +278,6 @@ section {
   display: block;
 }
 
-.hero__mario {
-  left: -6%;
-  top: 10%;
-  width: clamp(18rem, 28vw, 32rem);
-  z-index: 1;
-  animation: hero-float 6s var(--ease-spring) infinite alternate;
-}
-
 .hero__yoshi {
   right: -6%;
   top: 18%;
@@ -296,9 +287,19 @@ section {
   animation: hero-float 6.4s var(--ease-spring) infinite alternate;
 }
 
+.hero__mario {
+  left: 5%;
+  top: 10%;
+  width: clamp(18rem, 28vw, 25rem);
+  z-index: 1;
+  animation: hero-float 6s var(--ease-spring) infinite alternate;
+}
+
+ 
+
 .hero__planet {
   left: 50%;
-  bottom: -10%;
+  bottom: 8%;
   transform: translateX(-50%);
   width: clamp(28rem, 38vw, 46rem);
   z-index: 0;
@@ -332,6 +333,7 @@ section {
   z-index: 10;
   display: flex;
   flex-direction: column;
+  transform: translateY(-15rem);
   align-items: center;
   gap: var(--space-lg);
   max-width: 52rem;
