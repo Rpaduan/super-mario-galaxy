@@ -278,13 +278,18 @@ section {
   display: block;
 }
 
-.hero__yoshi {
-  right: -6%;
+.yoshi-container {
+  position: absolute;
+  right: 25%;
   top: 18%;
-  width: clamp(18rem, 28vw, 34rem);
-  transform: scaleX(-1);
   z-index: 1;
   animation: hero-float 6.4s var(--ease-spring) infinite alternate;
+}
+
+.hero__yoshi {
+  display: block;
+  width: clamp(18rem, 28vw, 25rem);
+  transform: scaleX(-1);
 }
 
 .hero__mario {
