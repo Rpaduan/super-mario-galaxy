@@ -68,10 +68,64 @@ function initFloatingNav() {
   window.addEventListener('scroll', updateActiveLink, { passive: true });
 }
 
+function initMarioScrollAnimation() {
+  if (typeof gsap === 'undefined' || typeof gsap.ScrollTrigger === 'undefined') {
+    console.debug('initMarioScrollAnimation: gsap or ScrollTrigger missing', typeof gsap, typeof gsap?.ScrollTrigger);
+    return;
+  }
+
+  gsap.registerPlugin(gsap.ScrollTrigger);
+
+  const debug = location.search.indexOf('debug=true') !== -1;
+
+  console.debug('initMarioScrollAnimation: creating timeline', { gsap: !!gsap, ScrollTrigger: !!gsap.ScrollTrigger, debug });
+
+  const tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: '#hero',
+      start: 'top top',
+      end: '+=100%',
+      scrub: true,
+      markers: debug
+    }
+  });
+
+  tl.to('.hero__mario', { top: '100vh', ease: 'none', duration: 1 }, 0)
+    .to('.hero__mario', { opacity: 0, ease: 'none', duration: 0.5 }, 0.5);
+}
+
+function initYoshiScrollAnimation() {
+  if (typeof gsap === 'undefined' || typeof gsap.ScrollTrigger === 'undefined') {
+    console.debug('initYoshiScrollAnimation: gsap or ScrollTrigger missing', typeof gsap, typeof gsap?.ScrollTrigger);
+    return;
+  }
+
+  gsap.registerPlugin(gsap.ScrollTrigger);
+
+  const debug = location.search.indexOf('debug=true') !== -1;
+
+  console.debug('initYoshiScrollAnimation: creating timeline', { gsap: !!gsap, ScrollTrigger: !!gsap.ScrollTrigger, debug });
+
+  const tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: '#hero',
+      start: 'top top',
+      end: '+=100%',
+      scrub: true,
+      markers: debug
+    }
+  });
+
+  tl.to('.yoshi-container', { top: '100vh', ease: 'none', duration: 1 }, 0)
+    .to('.hero__yoshi', { opacity: 0, ease: 'none', duration: 0.5 }, 0.5);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initFloatingNav();
   initStarfield();
-})
+  initMarioScrollAnimation();
+  initYoshiScrollAnimation();
+});
 
 /**
  * Initialize Starfield background
